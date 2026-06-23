@@ -58,10 +58,10 @@ while True:
 
         #input handling
         try:
-            guess = int(input(f"guess a number between 1 and {limit}:"))
+            guess = int(user_input)
         except ValueError:
             print("please enter a vaild number")
-
+        continue
         #range cheak
         if guess < 1 or guess> limit:
             print("Number is out of range")
